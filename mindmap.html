@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Stickers Blog - Mind Map</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            min-height: 100vh;
+            padding: 40px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #fff;
+            font-size: 32px;
+            margin-bottom: 40px;
+            text-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+        }
+        .mind-map {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+        .level {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .node {
+            background: linear-gradient(135deg, #7c3aed, #ec4899);
+            color: #fff;
+            padding: 20px 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(124, 58, 237, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .node:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(124, 58, 237, 0.6);
+        }
+        .node.root {
+            background: linear-gradient(135deg, #f59e0b, #ec4899);
+            font-size: 24px;
+            font-weight: bold;
+            padding: 30px 50px;
+        }
+        .node.main {
+            background: linear-gradient(135deg, #10b981, #3b82f6);
+        }
+        .node.child {
+            background: linear-gradient(135deg, #8b5cf6, #6366f1);
+            font-size: 14px;
+            padding: 15px 20px;
+        }
+        .connector {
+            width: 3px;
+            height: 30px;
+            background: linear-gradient(to bottom, #7c3aed, #ec4899);
+            margin: 0 auto;
+        }
+        .branch {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .branch-column {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .sub-nodes {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+        .mini-node {
+            background: #1e1b4b;
+            color: #a78bfa;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 13px;
+            border: 1px solid #7c3aed;
+        }
+        .emoji { font-size: 40px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Animated Stickers Blog - Mind Map</h1>
+        <div class="mind-map">
+            
+            <!-- Root -->
+            <div class="node root">✨ ANIMATED STICKERS BLOG</div>
+            
+            <div class="connector"></div>
+            
+            <!-- Main Branches -->
+            <div class="branch">
+                <div class="branch-column">
+                    <div class="node main">📄 PAGES</div>
+                    <div class="sub-nodes">
+                        <div class="mini-node">/ Home (Hero + Gallery + Posts)</div>
+                        <div class="mini-node">/blog (Blog Listing)</div>
+                        <div class="mini-node">/blog/[id] (Post Detail)</div>
+                        <div class="mini-node">/gallery (Sticker Gallery)</div>
+                    </div>
+                </div>
+                
+                <div class="branch-column">
+                    <div class="node main">🧩 COMPONENTS</div>
+                    <div class="sub-nodes">
+                        <div class="mini-node">Navbar (Sticky Header)</div>
+                        <div class="mini-node">Footer</div>
+                        <div class="mini-node">StickerGallery (Animated)</div>
+                        <div class="mini-node">BlogCard (Link + Hover)</div>
+                    </div>
+                </div>
+                
+                <div class="branch-column">
+                    <div class="node main">💾 DATA</div>
+                    <div class="sub-nodes">
+                        <div class="mini-node">posts.ts (6 Blog Posts)</div>
+                        <div class="mini-node">stickers.ts (12 Stickers)</div>
+                        <div class="mini-node">globals.css (Themes + Animations)</div>
+                        <div class="mini-node">layout.tsx (Metadata)</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="connector"></div>
+            
+            <!-- Tech Stack -->
+            <div class="level">
+                <div class="node child">⚛️ React 18</div>
+                <div class="node child">🚀 Next.js 14</div>
+                <div class="node child">🎨 TypeScript</div>
+                <div class="node child">💅 CSS Animations</div>
+                <div class="node child">📦 npm</div>
+            </div>
+            
+            <div class="connector"></div>
+            
+            <!-- Features -->
+            <div class="level">
+                <div class="node child">🎭 Animated Stickers</div>
+                <div class="node child">🔍 Search & Filter</div>
+                <div class="node child">📱 Responsive Design</div>
+                <div class="node child">🌈 Gradient Themes</div>
+                <div class="node child">✨ Hover Effects</div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
